@@ -1,0 +1,8 @@
+FastAPI
+uvicorn
+streamlit
+pydantic
+numpy
+pandas
+scikit-learn
+requests
